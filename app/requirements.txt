@@ -1,4 +1,6 @@
-streamlit
+streamlit>=1.45
+# must be the exact version printed by the notebook that saved the models
 scikit-learn==1.6.1
 joblib
 numpy
+pandas

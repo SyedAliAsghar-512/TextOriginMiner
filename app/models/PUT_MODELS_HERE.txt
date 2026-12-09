@@ -1,0 +1,3 @@
+Put the two model files here:
+- detector.joblib   (downloaded by notebooks/02_baseline_detection.ipynb, last cells)
+- attributor.joblib (downloaded by notebooks/03_features_attribution.ipynb, cell "Attribution model for the app")
