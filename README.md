@@ -6,7 +6,7 @@ Instructor: Dr. Zirak Khan · Lab: Syed Daniyal Asghar
 Can **classical text mining** (TF-IDF, Naive Bayes, Logistic Regression, SVM, Random Forest, K-means; no deep learning) tell
 **(1)** whether a news article was written by a human or an LLM, and **(2)** which of six LLMs wrote it?
 
-**Live app:** [paste the Streamlit link here]
+**Live app:** https://textoriginminer-cqnfuf6yqynccs4dtrg4bx.streamlit.app
 
 > ⚠️ **Ethics.** AI-text detectors make mistakes, including on genuine human writing. This is a course research demo and must **never** be used to accuse anyone of using AI.
 
